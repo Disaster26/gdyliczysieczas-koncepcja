@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Fundacja „Gdy Liczy się Czas” - pomoc onkodzieciom i ich rodzinom</title>
+<meta name="description" content="Fundacja „Gdy Liczy się Czas” od 2016 roku towarzyszy dzieciom z chorobą nowotworową i ich rodzinom. Piżama Centrum, Piękno Mamy, Bieg w Piżamach, Wylosuj Anioła. Wesprzyj nas.">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fonts/baloo2-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-1024.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w" imagesizes="(max-width:960px) 230vw, 66vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:700 800;font-display:swap;src:url(fonts/baloo2-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Baloo 2";font-weight:700 800;font-display:swap;src:url(fonts/baloo2-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Nunito";font-weight:400 700;font-display:swap;src:url(fonts/nunito-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Nunito";font-weight:400 700;font-display:swap;src:url(fonts/nunito-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--turkus:#56C8D8;--turkus-c:#0A6E7C;--noc:#08414A;--zolty:#F0B928;--zolty-c:#D99E0C;--tekst:#14272B;--szary:#F2F6F7;--linia:#DCE6E8;--max:1200px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 "Nunito",system-ui,sans-serif;color:var(--tekst);background:#fff;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--turkus-c)}
+h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:16px 16px 16px 4px;font:800 17px/1 "Nunito",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background-color .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-zolty{background:var(--zolty);color:#1d1600}
+.btn-zolty:hover{background:#F6C640}
+.btn-jasny{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-jasny:hover{background:rgba(255,255,255,.22)}
+.btn-turkus{background:var(--turkus-c);color:#fff}
+.btn-turkus:hover{background:#08606C}
+/* serce z logo */
+.serce{display:inline-block;width:.8em;height:.72em;flex:none}
+/* podzialka sekund */
+.sekundy{display:block;width:150px;height:12px;margin:18px 0 0;background:
+ linear-gradient(var(--zolty),var(--zolty)) right bottom/3px 12px no-repeat,
+ repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 9px) left bottom/100% 7px no-repeat;color:var(--turkus)}
+.sekundy.srodek{margin-left:auto;margin-right:auto}
+/* naglowek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo img{height:52px;width:auto}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{color:var(--tekst);text-decoration:none;font-weight:700;font-size:16px}
+.menu a:hover{color:var(--turkus-c)}
+.menu .btn{color:#1d1600;min-height:46px;padding:0 22px}
+.burger{display:none;width:46px;height:46px;border:0;background:var(--szary);border-radius:12px;cursor:pointer;position:relative}
+.burger span,.burger span:before,.burger span:after{position:absolute;left:12px;width:22px;height:2.5px;background:var(--tekst);border-radius:2px;content:"";transition:transform .2s}
+.burger span{top:22px}.burger span:before{top:-7px;left:0}.burger span:after{top:7px;left:0}
+.top.otwarte .burger span{background:transparent}
+.top.otwarte .burger span:before{transform:translateY(7px) rotate(45deg)}
+.top.otwarte .burger span:after{transform:translateY(-7px) rotate(-45deg)}
+.wesprzyj-tel{display:none}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 76px);display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--noc)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 30%}
+.hero picture{left:34%;width:66%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08414A 0%,#08414A 34%,rgba(8,65,74,.55) 46%,rgba(8,65,74,0) 60%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:48px;padding-bottom:48px}
+.hero-tekst{max-width:600px}
+.hero h1{font-size:clamp(34px,4.6vw,66px);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--zolty)}
+.hero p{font-size:clamp(16px,1.35vw,20px);margin:0 0 32px;max-width:540px;color:#E9F6F8}
+.hero .przyciski{display:flex;flex-wrap:wrap;gap:14px}
+/* pasek wplaty */
+.wplata{background:var(--zolty);color:#1d1600}
+.wplata .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 30px;padding-top:20px;padding-bottom:20px}
+.wplata b{font-family:"Baloo 2",sans-serif;font-size:20px;font-weight:800}
+.konto{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.konto code{font:700 clamp(17px,1.7vw,22px)/1.2 "Nunito",sans-serif;letter-spacing:.02em;white-space:nowrap}
+.kopiuj{min-height:42px;padding:0 16px;border-radius:12px 12px 12px 3px;border:2px solid #1d1600;background:transparent;font:800 15px "Nunito",sans-serif;color:#1d1600;cursor:pointer}
+.kopiuj:hover{background:#1d1600;color:var(--zolty)}
+.krs{font-weight:700;font-size:15px}
+/* sekcje */
+section{scroll-margin-top:80px}
+.sekcja{padding:clamp(64px,8vw,112px) 0}
+.szara{background:var(--szary)}
+.tytul{display:flex;align-items:center;gap:14px;font-size:clamp(30px,3.4vw,48px);color:var(--tekst)}
+.wstep{font-size:clamp(17px,1.4vw,20px);max-width:720px;margin:22px 0 0;color:#2D4448}
+/* misja */
+.misja{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.misja-foto{position:relative}
+.misja-foto img{width:100%;height:auto;border-radius:28px 28px 28px 6px}
+.misja-foto figcaption{margin-top:12px;font-size:14px;color:#557074}
+.liczby{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:36px 0 0;border-top:1px solid var(--linia)}
+.liczby div{padding:20px 12px 20px 0;border-bottom:1px solid var(--linia)}
+.liczby div:nth-child(odd){border-right:1px solid var(--linia)}
+.liczby div:nth-child(even){padding-left:22px}
+.liczby strong{display:block;font:800 clamp(34px,3.6vw,50px)/1 "Baloo 2",sans-serif;color:var(--turkus-c)}
+.liczby span{display:block;margin-top:6px;font-size:15px;line-height:1.4;color:#2D4448}
+/* projekty */
+.projekty-glowa{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:52px;height:52px;border-radius:14px;border:2px solid var(--turkus-c);background:#fff;color:var(--turkus-c);font:800 22px/1 "Nunito",sans-serif;cursor:pointer}
+.strzalki button:hover{background:var(--turkus-c);color:#fff}
+.tasma{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(290px,370px);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(24px,calc((100vw - var(--max))/2 + 24px)) 12px;scroll-padding-left:max(24px,calc((100vw - var(--max))/2 + 24px));scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+.tasma::-webkit-scrollbar{display:none}
+.tasma.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.karta{scroll-snap-align:start;background:#fff;border-radius:24px 24px 24px 6px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--linia),0 12px 30px -18px rgba(8,65,74,.35)}
+.karta img{width:100%;aspect-ratio:4/3;object-fit:cover;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.karta div{padding:22px 24px 26px}
+.karta h3{font-size:26px;color:var(--noc);margin-bottom:8px}
+.karta p{margin:0;font-size:16px;color:#2D4448}
+.karta .gdzie{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:var(--turkus-c)}
+/* jak pomoc */
+.ciemna{background:var(--noc);color:#E3F2F4;position:relative;overflow:hidden}
+.ciemna .tytul{color:#fff}
+.ciemna .wstep{color:#C7E4E8}
+.ciemna .sekundy{color:var(--turkus)}
+.pomoc{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,4vw,56px);margin-top:44px;align-items:start}
+.przelew{position:relative;background:#fff;color:var(--tekst);border-radius:28px 28px 28px 6px;padding:clamp(26px,3vw,40px)}
+.przelew h3{font-size:30px;color:var(--noc)}
+.przelew .konto{margin:18px 0 8px}
+.przelew .konto code{font-size:clamp(18px,1.9vw,23px);color:var(--noc);white-space:normal}
+.przelew .kopiuj{border-color:var(--turkus-c);color:var(--turkus-c)}
+.przelew .kopiuj:hover{background:var(--turkus-c);color:#fff}
+.przelew p{margin:10px 0 0;font-size:16px;color:#2D4448}
+.przelew details{margin-top:18px;border-top:1px solid var(--linia);padding-top:14px}
+.przelew summary{cursor:pointer;font-weight:800;color:var(--turkus-c)}
+.przelew dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+.przelew dt{font-weight:800}.przelew dd{margin:0;word-break:break-word}
+.przelew .btn{margin-top:24px}
+.sposoby{display:grid;gap:14px}
+.sposob{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.sposob:first-child{padding-top:4px}
+.sposob .nr{grid-row:span 2;font:800 34px/1 "Baloo 2",sans-serif;color:var(--zolty);min-width:44px}
+.sposob h3{font-size:24px;color:#fff}
+.sposob p{margin:0;font-size:16px;color:#C7E4E8}
+.duze-serce{position:absolute;right:-90px;top:-60px;width:520px;height:460px;opacity:.07;pointer-events:none}
+/* bazarek */
+.bazarek{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:center}
+.bazarek-foto{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bazarek-foto img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:22px 22px 22px 5px}
+.bazarek-foto img:last-child{margin-top:40px}
+.bazarek-foto img.produkt{object-fit:contain;background:#fff;border:1px solid var(--linia);padding:10px}
+/* glosy */
+.glosy{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.glos{background:#fff;border-radius:24px 24px 24px 6px;padding:28px 28px 26px;display:flex;flex-direction:column;gap:18px;border:1px solid var(--linia)}
+.glos blockquote{margin:0;font-size:17px;line-height:1.6}
+.glos blockquote:before{content:"”";display:block;font:800 64px/1 "Baloo 2",sans-serif;color:var(--turkus);height:30px;margin-bottom:6px}
+.glos footer{margin-top:auto;font-weight:800;color:var(--noc)}
+.glos footer span{display:block;font-weight:600;font-size:14px;color:var(--turkus-c)}
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.galeria img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px 20px 20px 5px}
+/* przejrzystosc i kontakt */
+.kontakt{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin-top:40px}
+.kontakt h3{font-size:22px;color:var(--noc);margin-bottom:10px}
+.kontakt p{margin:0 0 6px;font-size:16px}
+.kontakt a{font-weight:700}
+.dokumenty{list-style:none;padding:0;margin:0}
+.dokumenty li{padding:8px 0;border-bottom:1px solid var(--linia);font-size:16px}
+/* stopka */
+.stopka{background:var(--noc);color:#B9D9DE;font-size:15px}
+.stopka .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;padding-top:52px;padding-bottom:28px}
+.stopka h4{margin:0 0 12px;font:800 18px "Baloo 2",sans-serif;color:#fff}
+.stopka p{margin:0 0 6px}
+.stopka a{color:#E3F2F4;text-decoration:none}
+.stopka a:hover{text-decoration:underline}
+.stopka ul{list-style:none;margin:0;padding:0}.stopka li{margin:0 0 6px}
+.stopka .logo-biale{background:#fff;display:inline-block;padding:10px 14px;border-radius:16px 16px 16px 4px;margin-bottom:14px}
+.stopka .logo-biale img{height:44px;width:auto}
+.dol{border-top:1px solid rgba(255,255,255,.14)}
+.dol .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:22px;grid-template-columns:none}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}html{scroll-behavior:auto}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--noc);color:#fff;padding:12px 20px;border-radius:14px;font-weight:700;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none;z-index:99}
+.toast.widoczny{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1100px){
+ .menu{gap:20px}
+ .glosy{grid-template-columns:1fr 1fr}
+ .glosy .glos:last-child{grid-column:span 2}
+}
+@media (max-width:960px){
+ .top .wrap{height:64px}
+ .logo img{height:42px}
+ .burger{display:block}
+ .wesprzyj-tel{display:inline-flex;min-height:42px;padding:0 16px;font-size:15px;margin-left:auto}
+ .menu{position:absolute;left:0;right:0;top:64px;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 22px;border-bottom:1px solid var(--linia);display:none}
+ .top.otwarte .menu{display:flex}
+ .menu a{padding:14px 0;border-bottom:1px solid var(--linia);font-size:18px}
+ .menu .btn{display:none}
+ .hero{min-height:calc(100svh - 64px);align-items:flex-end}
+ .hero picture{left:0;width:100%}
+ .hero picture img{object-position:58% 20%}
+ .hero:after{background:linear-gradient(180deg,rgba(6,52,60,0) 22%,rgba(6,52,60,.55) 46%,rgba(6,52,60,.94) 72%,rgba(6,52,60,.97) 100%)}
+ .hero .wrap{padding-top:120px;padding-bottom:28px}
+ .misja,.pomoc,.bazarek{grid-template-columns:1fr}
+ .misja-foto{order:-1}
+ .kontakt{grid-template-columns:1fr 1fr}
+ .galeria{grid-template-columns:repeat(2,1fr)}
+ .stopka .wrap{grid-template-columns:1fr 1fr}
+ .stopka .wrap>div:first-child{grid-column:span 2}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 18px}
+ .hero h1{font-size:clamp(30px,8.6vw,38px);margin-bottom:14px}
+ .hero p{font-size:15.5px;line-height:1.5;margin-bottom:24px}
+ .hero .przyciski{flex-direction:column;gap:10px}
+ .hero .btn{width:100%;min-height:50px}
+ .wplata .wrap{flex-direction:column;align-items:flex-start;gap:8px;padding-top:18px;padding-bottom:18px}
+ .konto code{font-size:17px;white-space:normal}
+ .projekty-glowa .strzalki{display:none}
+ .tasma{grid-auto-columns:82%;padding:28px 18px 8px;scroll-padding-left:18px;gap:14px}
+ .glosy{grid-template-columns:1fr}
+ .glosy .glos:last-child{grid-column:auto}
+ .kontakt{grid-template-columns:1fr}
+ .liczby div:nth-child(even){padding-left:14px}
+ .tytul .serce{display:none}
+ .przelew{padding:24px 20px}
+ .przelew .konto code{font-size:clamp(15px,4.5vw,18px);white-space:nowrap;letter-spacing:0}
+ .bazarek-foto img:last-child{margin-top:24px}
+ .duze-serce{width:320px;height:290px;right:-80px;top:-40px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="serce" viewBox="0 0 100 90"><path transform="rotate(-10 50 45)" d="M50 86C22 66 3 50 3 29 3 14 14 4 28 4c10 0 17 5 22 13C55 9 62 4 72 4c14 0 25 10 25 25 0 21-19 37-47 57Z" fill="#56C8D8"/></symbol>
+</defs></svg>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="Fundacja Gdy liczy się czas - strona główna"><img src="img/logo.webp" width="500" height="185" alt="Fundacja Gdy liczy się czas"></a>
+  <a class="btn btn-zolty wesprzyj-tel" href="#pomoc">Wesprzyj</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <nav class="menu" id="menu">
+   <a href="#misja">O fundacji</a>
+   <a href="#projekty">Projekty</a>
+   <a href="#pomoc">Jak pomóc</a>
+   <a href="#bazarek">Bazarek</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn btn-zolty" href="#pomoc">Wesprzyj</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Fundacja Gdy Liczy się Czas">
+ <picture>
+  <img src="img/hero-1024.webp" srcset="img/hero-640.webp 640w, img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w" sizes="(max-width:960px) 230vw, 66vw" width="2048" height="1972" alt="Uśmiechnięta uczestniczka akcji Piękno Mamy w koszulce fundacji" fetchpriority="high">
+ </picture>
+ <div class="wrap">
+  <div class="hero-tekst">
+   <h1>Odczarowujemy rzeczywistość <em>onkodzieci</em></h1>
+   <p>Od 2016 roku towarzyszymy dzieciom z chorobą nowotworową i ich rodzinom: na oddziałach w Warszawie, Lublinie, Katowicach i Kielcach oraz w naszym Piżama Centrum.</p>
+   <div class="przyciski">
+    <a class="btn btn-zolty" href="#pomoc">Wesprzyj fundację</a>
+    <a class="btn btn-jasny" href="#projekty">Poznaj nasze projekty</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="wplata">
+ <div class="wrap">
+  <b>Wpłać darowiznę na konto fundacji</b>
+  <div class="konto"><code>66 1020 4900 0000 8402 3663 0770</code><button class="kopiuj" data-konto="66102049000000840236630770">Kopiuj numer</button></div>
+  <span class="krs">KRS 0000629943</span>
+ </div>
+</div>
+
+<section class="sekcja" id="misja">
+ <div class="wrap misja">
+  <div>
+   <h2 class="tytul"><svg class="serce" aria-hidden="true"><use href="#serce"/></svg>Gdy liczy się czas, każda sekunda jest droga</h2>
+   <span class="sekundy" aria-hidden="true"></span>
+   <p class="wstep">Spełniamy marzenia dzieci, organizujemy wyjazdy rehabilitacyjne i warsztaty, dajemy wsparcie psychologiczne i fizjoterapeutyczne. Kupujemy też to, czego brakuje na oddziałach: łóżka dla rodziców, pralki, suszarki, telewizory na sale. Tworzymy bajkę, w której choroba choć na chwilę schodzi na drugi plan.</p>
+   <div class="liczby">
+    <div><strong>10 lat</strong><span>pomagamy onkorodzinom</span></div>
+    <div><strong>50+</strong><span>akcji i projektów</span></div>
+    <div><strong>2000+</strong><span>godzin wolontariatu</span></div>
+    <div><strong>2 mln zł</strong><span>ponad tyle zebraliśmy dla onkopacjentów i ich rodzin</span></div>
+   </div>
+  </div>
+  <figure class="misja-foto" style="margin:0">
+   <img src="img/szpital-1200.webp" srcset="img/szpital-800.webp 800w, img/szpital-1200.webp 1200w, img/szpital-1600.webp 1600w" sizes="(max-width:960px) 100vw, 560px" width="1600" height="1066" loading="lazy" alt="Wolontariusze fundacji w kolorowych piżamach z dziećmi na oddziale onkologicznym">
+   <figcaption>Wolontariusze fundacji z dziećmi na oddziale.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="sekcja szara" id="projekty">
+ <div class="wrap projekty-glowa">
+  <div>
+   <h2 class="tytul"><svg class="serce" aria-hidden="true"><use href="#serce"/></svg>Nasze projekty</h2>
+   <span class="sekundy" aria-hidden="true"></span>
+   <p class="wstep">Każdy projekt to konkretna pomoc: miejsce, w którym dziecko może być po prostu dzieckiem, chwila oddechu dla mamy, prezent spełniający marzenie.</p>
+  </div>
+  <div class="strzalki"><button data-kier="-1" aria-label="Poprzednie projekty">&#8592;</button><button data-kier="1" aria-label="Następne projekty">&#8594;</button></div>
+ </div>
+ <div class="tasma" id="tasma">
+  <article class="karta"><img src="img/pizama-600.webp" width="600" height="800" loading="lazy" alt="Warsztaty kulinarne w Piżama Centrum"><div><h3>Piżama Centrum</h3><p>Miejsce w Warszawie i Lublinie stworzone dla onkodzieci i ich bliskich: arteterapia, joga, warsztaty muzyczne, plastyczne i kulinarne, pomoc psychologiczna i fizjoterapeutyczna. Jak w domu.</p><span class="gdzie">Warszawa i Lublin</span></div></article>
+  <article class="karta"><img src="img/piekno-750.webp" width="750" height="496" loading="lazy" alt="Mamy podczas akcji Piękno Mamy"><div><h3>Piękno Mamy</h3><p>Dzień metamorfozy dla mam dzieci leczonych onkologicznie: fryzura, makijaż i sesja zdjęciowa. Piękno, które dodaje skrzydeł.</p><span class="gdzie">Akcja nadziei i radości</span></div></article>
+  <article class="karta"><img src="img/bieg-600.webp" srcset="img/bieg-600.webp 600w, img/bieg-1196.webp 1196w" sizes="370px" width="600" height="800" loading="lazy" alt="Uczestnicy Biegu w Piżamach"><div><h3>Bieg i Dzień w Piżamach</h3><p>Ogólnopolska akcja charytatywna szkół, przedszkoli i firm. Biegniemy dla dzieci, żeby dać im drugą szansę. Dołączyć można w dowolnym momencie roku.</p><span class="gdzie">Zapisy trwają</span></div></article>
+  <article class="karta"><img src="img/aniol-700.webp" srcset="img/aniol-700.webp 700w, img/aniol-1000.webp 1000w" sizes="370px" width="700" height="700" loading="lazy" alt="Dzieci z prezentami z akcji Wylosuj Anioła"><div><h3>Wylosuj Anioła</h3><p>Darczyńcy spełniają świąteczne marzenia dzieci z oddziałów onkologicznych. Ponad 5000 prezentów trafiło już do dzieci.</p><span class="gdzie">Akcja świąteczna</span></div></article>
+  <article class="karta"><img src="img/onkookno-700.webp" srcset="img/onkookno-700.webp 700w, img/onkookno-1125.webp 1125w" sizes="370px" width="700" height="560" loading="lazy" alt="Postać z bajki na szpitalnym korytarzu podczas akcji OnkoOkno"><div><h3>OnkoOkno</h3><p>Mini pokazy przed oknami dzieci z oddziału onkologicznego. Bajkowi goście przychodzą tam, gdzie dzieci nie mogą wyjść.</p><span class="gdzie">Przed oknami oddziałów</span></div></article>
+  <article class="karta"><img src="img/ukraina-650.webp" width="650" height="488" loading="lazy" alt="Dzieci z domu dziecka z Mariupola"><div><h3>Dzieci Ukrainy</h3><p>Pomoc dla dzieci z domu dziecka z Mariupola i dzieci dotkniętych traumą wojny, dzięki naszym anielskim darczyńcom.</p><span class="gdzie">Polska i Ukraina</span></div></article>
+ </div>
+</section>
+
+<section class="sekcja ciemna" id="pomoc">
+ <svg class="duze-serce" viewBox="0 0 100 90" aria-hidden="true"><use href="#serce"/></svg>
+ <div class="wrap">
+  <h2 class="tytul"><svg class="serce" aria-hidden="true"><use href="#serce"/></svg>Zostań częścią bajki, którą piszemy</h2>
+  <span class="sekundy" aria-hidden="true"></span>
+  <p class="wstep">Każda wpłata, każda godzina wolontariatu i każda szkoła w piżamach to realna pomoc dla dzieci na oddziałach onkologicznych. Dołącz do grona Aniołów Dobra i Miłości.</p>
+  <div class="pomoc">
+   <div class="przelew">
+    <h3>Darowizna przelewem</h3>
+    <div class="konto"><code>66 1020 4900 0000 8402 3663 0770</code><button class="kopiuj" data-konto="66102049000000840236630770">Kopiuj</button></div>
+    <p>Fundacja „Gdy Liczy się Czas”, ul. Żytnia 13/143, 01-014 Warszawa</p>
+    <details>
+     <summary>Wpłaty w euro i dolarach</summary>
+     <dl>
+      <dt>EUR</dt><dd>PL33 1020 4900 0000 8602 3663 0771</dd>
+      <dt>USD</dt><dd>97 1020 4900 0000 8802 3663 0792</dd>
+      <dt>SWIFT</dt><dd>PPABPLPKXXX</dd>
+     </dl>
+    </details>
+    <a class="btn btn-zolty" href="#pomoc">Wpłać online</a>
+   </div>
+   <div class="sposoby">
+    <div class="sposob"><span class="nr">1</span><h3>Wesprzyj konkretny projekt</h3><p>Wpłata na Piżama Centrum, Piękno Mamy albo Bieg w Piżamach trafia dokładnie tam, gdzie chcesz.</p></div>
+    <div class="sposob"><span class="nr">2</span><h3>Kup cegiełkę w bazarku</h3><p>Dochód ze sprzedaży anielskich produktów przeznaczamy na bajkowe Centrum Rehabilitacji i Fizjoterapii dla onkodzieci.</p></div>
+    <div class="sposob"><span class="nr">3</span><h3>Zorganizuj Dzień w Piżamach</h3><p>Szkoła, przedszkole albo firma: wspólna zabawa w piżamach i zbiórka dla dzieci w szpitalach.</p></div>
+    <div class="sposob"><span class="nr">4</span><h3>Zostań wolontariuszem</h3><p>Pomóż przy akcjach na oddziałach, warsztatach w Piżama Centrum albo przy wydarzeniach fundacji.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sekcja" id="bazarek">
+ <div class="wrap bazarek">
+  <div class="bazarek-foto">
+   <img class="produkt" src="img/pluszak-566.webp" width="566" height="800" loading="lazy" alt="Pluszowy miś z akcji Przekaż Pluszaka Dla Dzieciaka">
+   <img src="img/warsztaty3-600.webp" width="600" height="800" loading="lazy" alt="Świąteczna sesja w Piżama Centrum">
+  </div>
+  <div>
+   <h2 class="tytul"><svg class="serce" aria-hidden="true"><use href="#serce"/></svg>Anielski bazarek</h2>
+   <span class="sekundy" aria-hidden="true"></span>
+   <p class="wstep">Charytatywne kalendarze, pakiety startowe Biegu w Piżamach i akcja „Przekaż Pluszaka Dla Dzieciaka”. Każdy zakup to cegiełka na bajkowe Centrum Rehabilitacji i Fizjoterapii dla onkodzieci.</p>
+   <p style="margin-top:28px"><a class="btn btn-turkus" href="#bazarek">Przejdź do bazarku</a></p>
+  </div>
+ </div>
+</section>
+
+<section class="sekcja szara" id="glosy">
+ <div class="wrap">
+  <h2 class="tytul"><svg class="serce" aria-hidden="true"><use href="#serce"/></svg>Co mówią rodziny</h2>
+  <span class="sekundy" aria-hidden="true"></span>
+  <div class="glosy">
+   <figure class="glos" style="margin:0"><blockquote>Odkąd zachorowała moja córka, pierwszy raz założyłam szpilki i zrobiłam makijaż, a to prawie 6 lat. Dziękujemy, że jesteście.</blockquote><footer>Natalia<span>akcja Piękno Mamy</span></footer></figure>
+   <figure class="glos" style="margin:0"><blockquote>Dziękuję za spełnienie marzeń mojego synka. Jego dzisiejszy uśmiech i radość nie do opisania. Dobro powraca!</blockquote><footer>Mama Dawida<span>akcja Wylosuj Anioła</span></footer></figure>
+   <figure class="glos" style="margin:0"><blockquote>Ten makijaż, fryzura, sesja: magia dla mnie, a dla synka, jak to określił, „najlepszy dzień w życiu”. Dziękujemy.</blockquote><footer>Agata<span>akcja Piękno Mamy</span></footer></figure>
+  </div>
+  <div class="galeria">
+   <img src="img/warsztaty1-600.webp" width="600" height="800" loading="lazy" alt="Warsztaty kulinarne dla dzieci i rodziców">
+   <img src="img/warsztaty2-600.webp" width="600" height="800" loading="lazy" alt="Warsztaty plastyczne w Piżama Centrum">
+   <img src="img/pizama-600.webp" width="600" height="800" loading="lazy" alt="Dzieci podczas zajęć w Piżama Centrum">
+   <img src="img/bieg-600.webp" width="600" height="800" loading="lazy" alt="Uczestnik Biegu w Piżamach">
+  </div>
+ </div>
+</section>
+
+<section class="sekcja" id="kontakt">
+ <div class="wrap">
+  <h2 class="tytul"><svg class="serce" aria-hidden="true"><use href="#serce"/></svg>Kontakt i dokumenty</h2>
+  <span class="sekundy" aria-hidden="true"></span>
+  <div class="kontakt">
+   <div>
+    <h3>Napisz albo zadzwoń</h3>
+    <p><a href="tel:+48570942770">+48 570 942 770</a></p>
+    <p><a href="mailto:gdyliczysieczas@gmail.com">gdyliczysieczas@gmail.com</a></p>
+   </div>
+   <div>
+    <h3>Piżama Centrum</h3>
+    <p>ul. Żytnia 13/143, 01-014 Warszawa</p>
+    <p>ul. Zielona 5, 20-082 Lublin</p>
+   </div>
+   <div>
+    <h3>Przejrzystość</h3>
+    <ul class="dokumenty">
+     <li>Statut Fundacji</li>
+     <li>Sprawozdanie merytoryczne 2024</li>
+     <li>Sprawozdanie finansowe 2024</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <div>
+   <span class="logo-biale"><img src="img/logo.webp" width="500" height="185" alt="Fundacja Gdy liczy się czas" loading="lazy"></span>
+   <p>Jesteśmy Fundacją Aniołów Miłości i Radości, działającą na rzecz onkodzieci i ich rodzin.</p>
+  </div>
+  <div>
+   <h4>Fundacja</h4>
+   <p>KRS 0000629943</p>
+   <p>NIP 9462661769</p>
+   <p>REGON 365038994</p>
+  </div>
+  <div>
+   <h4>Na skróty</h4>
+   <ul><li><a href="#projekty">Projekty</a></li><li><a href="#pomoc">Jak pomóc</a></li><li><a href="#bazarek">Bazarek</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+  </div>
+ </div>
+ <div class="dol">
+  <div class="wrap">
+   <span>© 2026 Fundacja „Gdy Liczy się Czas”</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=gdyliczysieczas.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite">Skopiowano numer konta</div>
+<script>
+(function(){
+ var top=document.getElementById('top'),b=top.querySelector('.burger');
+ b.addEventListener('click',function(){var o=top.classList.toggle('otwarte');b.setAttribute('aria-expanded',o)});
+ top.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('otwarte');b.setAttribute('aria-expanded','false')})});
+ var t=document.getElementById('toast'),tt;
+ document.querySelectorAll('.kopiuj').forEach(function(k){k.addEventListener('click',function(){
+  var n=k.getAttribute('data-konto');
+  (navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).catch(function(){var x=document.createElement('textarea');x.value=n;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove()}).finally(function(){t.classList.add('widoczny');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('widoczny')},1800)});
+ })});
+ var s=document.getElementById('tasma');
+ document.querySelectorAll('.strzalki button').forEach(function(x){x.addEventListener('click',function(){var c=s.querySelector('.karta');s.scrollBy({left:(c.offsetWidth+22)*x.getAttribute('data-kier'),behavior:'smooth'})})});
+ var d=false,sx=0,sl=0,ruch=0;
+ s.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;ruch=0;sx=e.clientX;sl=s.scrollLeft;s.classList.add('ciagnie')});
+ window.addEventListener('pointermove',function(e){if(!d)return;ruch=Math.abs(e.clientX-sx);s.scrollLeft=sl-(e.clientX-sx)});
+ window.addEventListener('pointerup',function(){if(!d)return;d=false;s.classList.remove('ciagnie')});
+})();
+</script>
+</body>
+</html>
